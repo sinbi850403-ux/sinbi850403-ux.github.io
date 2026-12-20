@@ -3,24 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HaruLabs</title>
+  <title>HaruLabs · 인벡스소프트</title>
+  <meta name="description" content="HaruLabs는 인벡스소프트(INVEX SOFT)가 운영하는 모바일 앱·게임 브랜드입니다." />
   <style>
-    body { font-family: -apple-system, sans-serif; background: #1A1008; color: #fff;
-           display: flex; align-items: center; justify-content: center;
-           min-height: 100vh; margin: 0; }
-    .card { text-align: center; padding: 48px 32px; }
-    h1 { font-size: 2rem; color: #B07850; margin-bottom: 8px; }
-    p { color: #888; margin-bottom: 24px; }
-    a { color: #B07850; text-decoration: none; border: 1px solid #B07850;
-        padding: 10px 24px; border-radius: 8px; }
-    a:hover { background: #B07850; color: #fff; }
+    :root { --bg:#1A1008; --card:#24170C; --line:#3a2814; --accent:#C98B5E; --text:#f4ece4; --muted:#ab9c8d; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; background: var(--bg);
+           color: var(--text); margin: 0; line-height: 1.6; }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 16px 40px; }
+    h1 { font-size: 2.2rem; color: var(--accent); margin: 0 0 4px; }
+    .lead { color: var(--muted); margin: 0 0 8px; }
+    h2 { font-size: 1.1rem; margin: 40px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    .app { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+    .app h3 { margin: 0 0 4px; font-size: 1.05rem; }
+    .app p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+    .app a { margin-right: 14px; font-size: .9rem; }
+    .tag { display: inline-block; font-size: .75rem; color: var(--accent); border: 1px solid var(--accent);
+           border-radius: 999px; padding: 0 8px; margin-left: 6px; vertical-align: 2px; }
+    a { color: var(--accent); }
+    dl { display: grid; grid-template-columns: 9em 1fr; gap: 6px 12px; margin: 0; font-size: .95rem; }
+    dt { color: var(--muted); }
+    dd { margin: 0; }
+    footer { color: var(--muted); font-size: .8rem; margin-top: 48px; }
+    @media (max-width: 480px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: 10px; } }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>HaruLabs</h1>
-    <p>하루 한 장 — 매일 사진 한 장으로 기록하는 일기</p>
-    <a href="privacy_policy.html">개인정보처리방침</a>
+<main>
+  <h1>HaruLabs</h1>
+  <p class="lead">HaruLabs는 <strong>인벡스소프트</strong>가 운영하는 모바일 앱·게임 브랜드입니다.</p>
+  <p class="lead">HaruLabs is the mobile app and game brand of INVEX SOFT (인벡스소프트), a registered business in the Republic of Korea.</p>
+
+  <h2>앱 · Apps</h2>
+  <div class="app">
+    <h3>냥대리: 회사 키우기 <span class="tag">Google Play</span></h3>
+    <p>원룸에서 상장까지, 고양이 대리와 함께 회사를 키우는 방치형 게임</p>
+    <a href="https://play.google.com/store/apps/details?id=kr.harulabs.nyangdaeri">Google Play</a>
+    <a href="nyangdaeri/privacy.html">개인정보처리방침</a>
   </div>
+  <div class="app">
+    <h3>간당간당</h3>
+    <p>아슬아슬하게 레벨을 넘는 캐주얼 게임</p>
+    <a href="gandang/privacy.html">개인정보처리방침</a>
+  </div>
+  <div class="app">
+    <h3>알뜰한끼</h3>
+    <p>주변 착한가격업소를 지도에서 찾아보는 앱</p>
+    <a href="goodprice/privacy.html">개인정보처리방침</a>
+  </div>
+
+  <h2>사업자 정보 · Business information</h2>
+  <dl>
+    <dt>상호 (Company)</dt><dd>인벡스소프트 (INVEX SOFT)</dd>
+    <dt>대표자</dt><dd>이상용</dd>
+    <dt>사업자등록번호</dt><dd>271-09-03499</dd>
+    <dt>통신판매업 신고</dt><dd>제2026-별내-2012호</dd>
+    <dt>사업장 주소</dt><dd>경기도 남양주시 별내중앙로 26, 10층 1002-355호 (별내동, 진영엔타워) 12113</dd>
+    <dt>문의 (Contact)</dt><dd><a href="mailto:sinbi850403@gmail.com">sinbi850403@gmail.com</a></dd>
+  </dl>
+
+  <footer>© 2026 인벡스소프트 (INVEX SOFT) · HaruLabs</footer>
+</main>
 </body>
 </html>
